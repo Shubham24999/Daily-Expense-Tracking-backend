@@ -9,13 +9,13 @@ import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 
-import com.backend.tracker.entity.Budget;
-import com.backend.tracker.entity.ExpenseDetails;
-import com.backend.tracker.entity.Users;
+import com.backend.tracker.db.entity.Budget;
+import com.backend.tracker.db.entity.ExpenseDetails;
+import com.backend.tracker.db.entity.Users;
+import com.backend.tracker.db.repository.BudgetRepository;
+import com.backend.tracker.db.repository.ExpenseDetailsRepository;
 import com.backend.tracker.helper.RequestResponse;
 import com.backend.tracker.model.BudgetAndExpenseDataModel;
-import com.backend.tracker.repository.ExpenseDetailsRepository;
-import com.backend.tracker.repository.BudgetRepository;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;

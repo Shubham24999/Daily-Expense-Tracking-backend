@@ -9,9 +9,9 @@ import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.stereotype.Service;
 
-import com.backend.tracker.entity.Users;
+import com.backend.tracker.db.entity.Users;
+import com.backend.tracker.db.repository.UsersRepository;
 import com.backend.tracker.helper.UserPrinciple;
-import com.backend.tracker.repository.UsersRepository;
 
 
 @Service

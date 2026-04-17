@@ -1,5 +1,5 @@
 
-package com.backend.tracker.repository;
+package com.backend.tracker.db.repository;
 
 import java.util.List;
 
@@ -9,8 +9,8 @@ import org.springframework.data.jpa.repository.*;
 import org.springframework.data.repository.query.Param;
 import org.springframework.stereotype.Repository;
 
-import com.backend.tracker.entity.ExpenseDetails;
-import com.backend.tracker.entity.Users;
+import com.backend.tracker.db.entity.ExpenseDetails;
+import com.backend.tracker.db.entity.Users;
 
 @Repository
 public interface ExpenseDetailsRepository extends JpaRepository<ExpenseDetails, Long> {

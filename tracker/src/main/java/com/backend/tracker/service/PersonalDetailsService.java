@@ -5,10 +5,10 @@ import java.util.Optional;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.backend.tracker.entity.Users;
+import com.backend.tracker.db.entity.Users;
+import com.backend.tracker.db.repository.UsersRepository;
 import com.backend.tracker.helper.RequestResponse;
 import com.backend.tracker.model.UserSignUpModel;
-import com.backend.tracker.repository.UsersRepository;
 
 @Service
 public class PersonalDetailsService {

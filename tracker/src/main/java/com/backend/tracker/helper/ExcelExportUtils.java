@@ -10,7 +10,7 @@ import java.util.List;
 import org.apache.poi.ss.usermodel.*;
 import org.apache.poi.xssf.usermodel.XSSFWorkbook;
 
-import com.backend.tracker.entity.ExpenseDetails;
+import com.backend.tracker.db.entity.ExpenseDetails;
 
 public class ExcelExportUtils {
 

@@ -1,6 +1,6 @@
 package com.backend.tracker.helper;
 
-import com.backend.tracker.entity.ExpenseDetails;
+import com.backend.tracker.db.entity.ExpenseDetails;
 import com.itextpdf.text.*;
 import com.itextpdf.text.pdf.*;
 

@@ -11,8 +11,8 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Component;
 
-import com.backend.tracker.entity.Users;
-import com.backend.tracker.repository.UsersRepository;
+import com.backend.tracker.db.entity.Users;
+import com.backend.tracker.db.repository.UsersRepository;
 
 @Component
 public class DailySummaryScheduler {

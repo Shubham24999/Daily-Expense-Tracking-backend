@@ -13,12 +13,13 @@ import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.stereotype.Service;
 import org.springframework.util.StringUtils;
 import org.springframework.security.core.Authentication;
-import com.backend.tracker.entity.Users;
+
+import com.backend.tracker.db.entity.Users;
+import com.backend.tracker.db.repository.UsersRepository;
 import com.backend.tracker.helper.RequestResponse;
 import com.backend.tracker.helper.SignUpLogInResponse;
 import com.backend.tracker.model.LoginRequestModel;
 import com.backend.tracker.model.UserSignUpModel;
-import com.backend.tracker.repository.UsersRepository;
 
 @Service
 public class UserService {

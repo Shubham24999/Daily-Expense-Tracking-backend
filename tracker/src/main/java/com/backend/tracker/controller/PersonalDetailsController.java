@@ -16,17 +16,18 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 import java.io.IOException;
-import com.backend.tracker.entity.ExpenseDetails;
+
+import com.backend.tracker.db.entity.ExpenseDetails;
+import com.backend.tracker.db.entity.Users;
+import com.backend.tracker.db.repository.UsersRepository;
 import com.backend.tracker.helper.ExcelExportUtils;
 import com.backend.tracker.helper.PdfExportUtil;
 import com.backend.tracker.service.ExpenseService;
 
 import org.springframework.http.*;
 
-import com.backend.tracker.entity.Users;
 import com.backend.tracker.helper.RequestResponse;
 import com.backend.tracker.model.UserSignUpModel;
-import com.backend.tracker.repository.UsersRepository;
 import com.backend.tracker.service.PersonalDetailsService;
 
 @RestController

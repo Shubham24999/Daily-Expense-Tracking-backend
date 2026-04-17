@@ -1,12 +1,12 @@
-package com.backend.tracker.repository;
+package com.backend.tracker.db.repository;
 
 import java.util.Optional;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
-import com.backend.tracker.entity.Budget;
-import com.backend.tracker.entity.Users;
+import com.backend.tracker.db.entity.Budget;
+import com.backend.tracker.db.entity.Users;
 
 @Repository
 public interface BudgetRepository extends JpaRepository<Budget, Long> {

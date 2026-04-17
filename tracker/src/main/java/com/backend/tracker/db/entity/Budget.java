@@ -1,4 +1,4 @@
-package com.backend.tracker.entity;
+package com.backend.tracker.db.entity;
 
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
